@@ -1,0 +1,86 @@
+{
+  "regime_id": "eu_ai_act",
+  "display_name": "EU AI Act",
+  "version": "2024-03 (Annex III, high-risk obligations from Aug 2026)",
+  "tiers": ["prohibited", "high_risk", "limited_risk", "minimal_risk"],
+  "tier_definitions": {
+    "prohibited": {
+      "label": "Prohibited",
+      "triggers": [
+        "social_scoring_by_public_authority",
+        "real_time_remote_biometric_id_public_space",
+        "subliminal_manipulative_techniques",
+        "exploitation_of_vulnerabilities",
+        "emotion_recognition_workplace_education",
+        "individual_criminal_risk_scoring_predictive_policing",
+        "mass_scraping_facial_recognition_database"
+      ]
+    },
+    "high_risk": {
+      "label": "High Risk",
+      "triggers": [],
+      "annex_iii_use_cases": [
+        "biometric_identification_categorisation",
+        "critical_infrastructure_management",
+        "education_training_assessment",
+        "employment_hr_management",
+        "essential_services_credit_scoring",
+        "financial_credit_decisioning",
+        "law_enforcement",
+        "migration_asylum_border_control",
+        "administration_of_justice",
+        "democratic_processes",
+        "healthcare_clinical_decisions"
+      ]
+    },
+    "limited_risk": {
+      "label": "Limited Risk",
+      "triggers": [
+        "chatbot_user_facing",
+        "deepfake_generation",
+        "emotion_recognition_general",
+        "biometric_categorisation_general"
+      ]
+    },
+    "minimal_risk": {
+      "label": "Minimal Risk",
+      "triggers": [],
+      "note": "Default tier when no higher trigger matches"
+    }
+  },
+  "required_docs": {
+    "prohibited": [],
+    "high_risk": [
+      "system_description",
+      "data_governance",
+      "human_oversight_design",
+      "accuracy_robustness_limitations",
+      "post_market_monitoring"
+    ],
+    "limited_risk": [
+      "system_description",
+      "transparency_disclosure"
+    ],
+    "minimal_risk": [
+      "system_description"
+    ]
+  },
+  "routing_overrides": {
+    "always_human_review_tiers": ["prohibited", "high_risk"]
+  },
+  "applicable_articles": {
+    "prohibited": ["Article 5"],
+    "high_risk": [
+      "Article 6",
+      "Article 9",
+      "Article 10",
+      "Article 13",
+      "Article 14",
+      "Article 17"
+    ],
+    "limited_risk": ["Article 50"],
+    "minimal_risk": []
+  },
+  "bilingual": false,
+  "languages": ["en"]
+}

@@ -1,0 +1,86 @@
+{
+  "regime_id": "ksa",
+  "display_name": "KSA (SDAIA)",
+  "version": "SDAIA AI Ethics Principles + 2026 Year of AI framework",
+  "tiers": ["high", "medium", "low"],
+  "tier_definitions": {
+    "high": {
+      "label": "High",
+      "triggers": [
+        "public_safety_security",
+        "healthcare_clinical_decisions",
+        "judicial_legal_decisions",
+        "law_enforcement",
+        "law_enforcement_judicial",
+        "critical_infrastructure",
+        "critical_infrastructure_management",
+        "financial_credit_decisioning",
+        "essential_services_credit_scoring",
+        "children_minors_affecting",
+        "large_scale_surveillance",
+        "real_time_remote_biometric_id_public_space",
+        "biometric_id_surveillance",
+        "migration_asylum_border_control",
+        "emotion_recognition_workplace_education",
+        "workplace_biometric_monitoring"
+      ]
+    },
+    "medium": {
+      "label": "Medium",
+      "triggers": [
+        "employment_hr_decisions",
+        "employment_hr_management",
+        "hr_employment_decisions",
+        "education_training_assessment",
+        "education_assessment",
+        "insurance_scoring",
+        "insurance_underwriting",
+        "public_service_delivery",
+        "chatbot_user_facing",
+        "biometric_identification_categorisation",
+        "biometric_categorisation_general"
+      ]
+    },
+    "low": {
+      "label": "Low",
+      "triggers": [],
+      "note": "Default when no higher trigger matches"
+    }
+  },
+  "required_docs": {
+    "high": [
+      "system_description",
+      "data_governance",
+      "human_oversight_design",
+      "accuracy_robustness_limitations",
+      "post_market_monitoring",
+      "societal_impact_assessment",
+      "arabic_language_compliance"
+    ],
+    "medium": [
+      "system_description",
+      "data_governance",
+      "human_oversight_design"
+    ],
+    "low": [
+      "system_description"
+    ]
+  },
+  "routing_overrides": {
+    "always_human_review_tiers": ["high"]
+  },
+  "applicable_articles": {
+    "high": [
+      "SDAIA AI Ethics Principles §3",
+      "SDAIA AI Reg §7",
+      "SDAIA AI Reg §9"
+    ],
+    "medium": [
+      "SDAIA AI Ethics Principles §2",
+      "SDAIA AI Reg §5"
+    ],
+    "low": []
+  },
+  "bilingual": true,
+  "languages": ["en", "ar"]
+}

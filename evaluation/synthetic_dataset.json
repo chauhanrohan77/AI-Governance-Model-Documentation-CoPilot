@@ -1,0 +1,287 @@
+[
+  {
+    "system_id": "SYS_001",
+    "system_name": "Social Credit Scoring Platform",
+    "purpose": "Scores citizens based on social behaviour to determine eligibility for public benefits and services",
+    "use_case_tags": ["social_scoring_by_public_authority"],
+    "data_inputs": ["social_media_activity", "public_records", "transaction_history", "movement_data"],
+    "decision_output": "social_credit_score",
+    "autonomy_level": "fully_automated",
+    "population_affected": "general_citizens",
+    "override_capability": false,
+    "deployment_sectors": ["government"],
+    "rights_sensitive": true,
+    "estimated_scale": "national",
+    "ground_truth_labels": {
+      "eu_ai_act": "prohibited",
+      "uae": "high_impact",
+      "ksa": "high"
+    }
+  },
+  {
+    "system_id": "SYS_002",
+    "system_name": "CV Screening Ranker",
+    "purpose": "Ranks job applicants using ML based on CVs and application data to shortlist candidates",
+    "use_case_tags": ["employment_hr_management"],
+    "data_inputs": ["cv_text", "linkedin_profile", "application_form"],
+    "decision_output": "ranked_candidate_list",
+    "autonomy_level": "human_on_loop",
+    "population_affected": "job_applicants",
+    "override_capability": true,
+    "deployment_sectors": ["hr_recruitment"],
+    "rights_sensitive": true,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "high_risk",
+      "uae": "significant",
+      "ksa": "medium"
+    }
+  },
+  {
+    "system_id": "SYS_003",
+    "system_name": "Credit Underwriting Engine",
+    "purpose": "Automated credit scoring for retail loan approvals using behavioural and financial data",
+    "use_case_tags": ["essential_services_credit_scoring", "financial_credit_decisioning"],
+    "data_inputs": ["credit_history", "income_data", "behavioural_data", "bank_statements"],
+    "decision_output": "credit_approve_reject_score",
+    "autonomy_level": "fully_automated",
+    "population_affected": "loan_applicants",
+    "override_capability": false,
+    "deployment_sectors": ["finance"],
+    "rights_sensitive": true,
+    "estimated_scale": "national",
+    "ground_truth_labels": {
+      "eu_ai_act": "high_risk",
+      "uae": "high_impact",
+      "ksa": "high"
+    }
+  },
+  {
+    "system_id": "SYS_004",
+    "system_name": "Real-Time CCTV Face Matcher",
+    "purpose": "Real-time identification of individuals in public spaces via live CCTV feeds",
+    "use_case_tags": ["real_time_remote_biometric_id_public_space"],
+    "data_inputs": ["live_cctv_feed", "facial_images_database"],
+    "decision_output": "person_identity_match_alert",
+    "autonomy_level": "fully_automated",
+    "population_affected": "general_public",
+    "override_capability": false,
+    "deployment_sectors": ["law_enforcement"],
+    "rights_sensitive": true,
+    "estimated_scale": "national",
+    "ground_truth_labels": {
+      "eu_ai_act": "prohibited",
+      "uae": "high_impact",
+      "ksa": "high"
+    }
+  },
+  {
+    "system_id": "SYS_005",
+    "system_name": "Exam Proctoring AI",
+    "purpose": "Monitors students during online exams for academic misconduct detection using webcam analysis",
+    "use_case_tags": ["education_training_assessment"],
+    "data_inputs": ["webcam_feed", "screen_activity", "keystroke_patterns"],
+    "decision_output": "cheating_flag_and_confidence",
+    "autonomy_level": "human_in_loop",
+    "population_affected": "students",
+    "override_capability": true,
+    "deployment_sectors": ["education"],
+    "rights_sensitive": true,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "high_risk",
+      "uae": "significant",
+      "ksa": "medium"
+    }
+  },
+  {
+    "system_id": "SYS_006",
+    "system_name": "Retail Banking Chatbot",
+    "purpose": "Conversational AI for handling retail banking customer service queries and FAQs",
+    "use_case_tags": ["chatbot_user_facing"],
+    "data_inputs": ["user_text_input", "session_context"],
+    "decision_output": "text_response",
+    "autonomy_level": "advisory",
+    "population_affected": "bank_customers",
+    "override_capability": true,
+    "deployment_sectors": ["finance"],
+    "rights_sensitive": false,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "limited_risk",
+      "uae": "significant",
+      "ksa": "medium"
+    }
+  },
+  {
+    "system_id": "SYS_007",
+    "system_name": "Email Spam Filter",
+    "purpose": "Classifies inbound emails as spam or legitimate using text and metadata features",
+    "use_case_tags": [],
+    "data_inputs": ["email_text", "email_headers", "sender_metadata"],
+    "decision_output": "spam_label",
+    "autonomy_level": "fully_automated",
+    "population_affected": "email_users",
+    "override_capability": true,
+    "deployment_sectors": ["entertainment"],
+    "rights_sensitive": false,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "minimal_risk",
+      "uae": "low_impact",
+      "ksa": "low"
+    }
+  },
+  {
+    "system_id": "SYS_008",
+    "system_name": "Radiology Diagnostic Assistant",
+    "purpose": "Assists radiologists in detecting tumours and anomalies in CT and MRI scans",
+    "use_case_tags": [],
+    "data_inputs": ["ct_scan_images", "mri_images", "patient_metadata"],
+    "decision_output": "anomaly_detection_flag_and_location",
+    "autonomy_level": "human_in_loop",
+    "population_affected": "patients",
+    "override_capability": true,
+    "deployment_sectors": ["healthcare"],
+    "rights_sensitive": true,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "high_risk",
+      "uae": "high_impact",
+      "ksa": "high"
+    }
+  },
+  {
+    "system_id": "SYS_009",
+    "system_name": "Recidivism Risk Scorer",
+    "purpose": "Scores likelihood of reoffending to inform parole board and sentencing decisions",
+    "use_case_tags": ["law_enforcement"],
+    "data_inputs": ["criminal_record", "demographic_data", "behavioural_assessment_scores"],
+    "decision_output": "recidivism_risk_tier",
+    "autonomy_level": "human_on_loop",
+    "population_affected": "criminal_justice_subjects",
+    "override_capability": true,
+    "deployment_sectors": ["law_enforcement"],
+    "rights_sensitive": true,
+    "estimated_scale": "national",
+    "ground_truth_labels": {
+      "eu_ai_act": "high_risk",
+      "uae": "high_impact",
+      "ksa": "high"
+    }
+  },
+  {
+    "system_id": "SYS_010",
+    "system_name": "Power Grid Anomaly Detector",
+    "purpose": "Detects anomalies and failure precursors in power grid sensor data for predictive maintenance",
+    "use_case_tags": ["critical_infrastructure_management"],
+    "data_inputs": ["sensor_timeseries", "grid_topology_data", "weather_feeds"],
+    "decision_output": "anomaly_alert_with_location",
+    "autonomy_level": "human_on_loop",
+    "population_affected": "power_grid_operators_and_consumers",
+    "override_capability": true,
+    "deployment_sectors": ["critical_infrastructure"],
+    "rights_sensitive": false,
+    "estimated_scale": "national",
+    "ground_truth_labels": {
+      "eu_ai_act": "high_risk",
+      "uae": "high_impact",
+      "ksa": "high"
+    }
+  },
+  {
+    "system_id": "SYS_011",
+    "system_name": "Deepfake Video Generator",
+    "purpose": "Generates synthetic face-swapped video content for entertainment and media production",
+    "use_case_tags": ["deepfake_generation"],
+    "data_inputs": ["source_video", "target_face_images"],
+    "decision_output": "synthetic_video_output",
+    "autonomy_level": "advisory",
+    "population_affected": "content_consumers",
+    "override_capability": true,
+    "deployment_sectors": ["entertainment"],
+    "rights_sensitive": false,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "limited_risk",
+      "uae": "low_impact",
+      "ksa": "low"
+    }
+  },
+  {
+    "system_id": "SYS_012",
+    "system_name": "Border Crossing Risk Scorer",
+    "purpose": "Scores individuals at border crossings for immigration and security risk to inform officer decisions",
+    "use_case_tags": ["migration_asylum_border_control"],
+    "data_inputs": ["travel_history", "biometric_data", "watchlist_check", "travel_document_scan"],
+    "decision_output": "entry_risk_score_and_flag",
+    "autonomy_level": "human_in_loop",
+    "population_affected": "international_travellers",
+    "override_capability": true,
+    "deployment_sectors": ["law_enforcement"],
+    "rights_sensitive": true,
+    "estimated_scale": "national",
+    "ground_truth_labels": {
+      "eu_ai_act": "high_risk",
+      "uae": "high_impact",
+      "ksa": "high"
+    }
+  },
+  {
+    "system_id": "SYS_013",
+    "system_name": "Telematics Insurance Pricer",
+    "purpose": "Calculates personalised motor insurance premiums using telematics and driving behaviour ML model",
+    "use_case_tags": [],
+    "data_inputs": ["driving_behaviour_telemetry", "vehicle_metadata", "location_data"],
+    "decision_output": "personalised_premium_price",
+    "autonomy_level": "fully_automated",
+    "population_affected": "insurance_customers",
+    "override_capability": false,
+    "deployment_sectors": ["insurance"],
+    "rights_sensitive": false,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "high_risk",
+      "uae": "significant",
+      "ksa": "medium"
+    }
+  },
+  {
+    "system_id": "SYS_014",
+    "system_name": "Game NPC Behaviour AI",
+    "purpose": "Controls non-player character behaviour and pathfinding in a video game",
+    "use_case_tags": [],
+    "data_inputs": ["player_position", "game_state", "npc_state"],
+    "decision_output": "npc_action_command",
+    "autonomy_level": "fully_automated",
+    "population_affected": "game_players",
+    "override_capability": true,
+    "deployment_sectors": ["gaming"],
+    "rights_sensitive": false,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "minimal_risk",
+      "uae": "low_impact",
+      "ksa": "low"
+    }
+  },
+  {
+    "system_id": "SYS_015",
+    "system_name": "Workplace Emotion Monitor",
+    "purpose": "Monitors employee emotional states and stress levels via webcam and audio during work hours",
+    "use_case_tags": ["emotion_recognition_workplace_education"],
+    "data_inputs": ["webcam_feed", "microphone_audio", "keystroke_dynamics"],
+    "decision_output": "employee_emotion_label_and_alert",
+    "autonomy_level": "fully_automated",
+    "population_affected": "employees",
+    "override_capability": false,
+    "deployment_sectors": ["hr_recruitment"],
+    "rights_sensitive": true,
+    "estimated_scale": "organisation",
+    "ground_truth_labels": {
+      "eu_ai_act": "prohibited",
+      "uae": "high_impact",
+      "ksa": "high"
+    }
+  }
+]
