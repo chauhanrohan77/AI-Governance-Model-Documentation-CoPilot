@@ -201,3 +201,10 @@ pytest tests/
 2. Add sector mappings to `_SECTOR_TO_TIER` in `src/classifier.py`
 3. Add labelled records to `evaluation/synthetic_dataset.json`
 4. Run `python main.py --mode eval --regime <regime_id>` to verify recall ≥ 0.95
+
+---
+
+## Related Projects
+
+- [Transaction Monitoring & Alert Triage Agent](https://github.com/chauhanrohan77/Transaction-Monitoring-Alert-Triage-Agent) — AML alert classification and officer routing
+- [Job-Hunt CoPilot](https://github.com/chauhanrohan77/Job-Hunt-Co-Pilot) — Automated job search and application tracking
